@@ -1,2 +1,0 @@
-# CChatbot
-My simple chatbot
